@@ -2,7 +2,7 @@
 
 A modern, responsive business consultancy website developed as a portfolio project by **Crimson Nova Web Studios**.
 
-## Live Demo
+## Live Demo 2026
 
 https://northstarpremium.netlify.app/
 
